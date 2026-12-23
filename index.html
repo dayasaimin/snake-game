@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game | Classic Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+        <header>
+            <h1>🐍 Snake Game</h1>
+            <p>Classic Arcade Edition</p>
+        </header>
+
+        <section class="score-board">
+            <div>
+                <span>Score</span>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div>
+                <span>High Score</span>
+                <h2 id="highScore">0</h2>
+            </div>
+        </section>
+
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+        <div id="gameMessage">
+            <h2>Ready to Play?</h2>
+            <p>Press Start to begin!</p>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn">Start Game</button>
+            <button id="pauseBtn">Pause</button>
+            <button id="restartBtn">Restart</button>
+        </div>
+
+        <p class="instructions">
+            Use Arrow Keys or WASD to move.
+        </p>
+
+        <p class="footer">Developed as a Software Engineering Portfolio Project</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
