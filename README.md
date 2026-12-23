@@ -3,10 +3,10 @@
 A browser-based Snake Game developed using HTML, CSS and JavaScript as part of a Software Engineering portfolio.
 
 ## Live Demo
-[Play Snake Game](YOUR_GITHUB_PAGES_URL)
+https://dayasaimin.github.io/snake-game/
 
 ## Source Code
-[View Repository](YOUR_GITHUB_REPOSITORY_URL)
+https://github.com/dayasaimin/snake-game/blob/main/index.html
 
 ## Technologies Used
 - HTML5
